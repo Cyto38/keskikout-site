@@ -9,6 +9,7 @@ HTML/CSS statique, sans framework, hébergé sur **GitHub Pages**.
 - `en/index.html` — accueil EN
 - `confidentialite/index.html` — politique de confidentialité FR (URL Play Console)
 - `en/privacy/index.html` — privacy policy EN
+- `conditions/index.html` — conditions générales d'utilisation et de vente, FR seulement (lien du paywall de l'app, `keskikout.fr/conditions`) ; protégée contre la traduction automatique
 - `app/index.html`, `en/app/index.html` — passerelle : redirection vers la fiche Google Play (`keskikout.fr/app`)
 
 ## Design
