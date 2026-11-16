@@ -11,6 +11,7 @@ HTML/CSS statique, sans framework, hébergé sur **GitHub Pages**.
 - `en/privacy/index.html` — privacy policy EN
 - `conditions/index.html` — conditions générales d'utilisation et de vente, FR seulement (lien du paywall de l'app, `keskikout.fr/conditions`) ; protégée contre la traduction automatique
 - `app/index.html`, `en/app/index.html` — passerelle : redirection vers la fiche Google Play (`keskikout.fr/app`)
+- `presse/index.html` — espace presse (`keskikout.fr/presse`) : pitch, créateur, visuels dans `assets/presse/`, contact
 
 ## Design
 Sobre, mobile-first, aligné sur l'app : accent `#7C3AED`, fond clair, police système.
