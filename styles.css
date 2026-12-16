@@ -158,3 +158,9 @@ section h2 { font-size: 24px; margin: 0 0 24px; text-align: center; }
 .presse-visuels .presse-icone { width: 160px; margin: 0 auto; border-radius: 36px; }
 .presse-visuels figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
 @media (min-width: 640px) { .presse-visuels { grid-template-columns: repeat(4, 1fr); } }
+
+/* Guides de résiliation /resilier : encadré d'appel vers l'appli */
+.resilier ol li, .resilier ul li { margin-bottom: 6px; }
+.resilier-cta { margin: 32px 0 24px; padding: 20px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-alt); text-align: center; }
+.resilier-cta h2 { margin-top: 0; }
+.resilier-cta p { color: var(--muted); max-width: 56ch; margin: 0 auto 16px; }
